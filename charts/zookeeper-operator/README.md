@@ -53,10 +53,10 @@ The following table lists the configurable parameters of the zookeeper-operator 
 | `hooks.backoffLimit` | backoffLimit for batch jobs | `10` |
 | `hooks.delete` | Create pre-delete hook which ensures that the operator cannot be deleted until the zookeeper cluster custom resources have been cleaned up | `true` |
 | `hooks.image.repository` | Image repository for batch jobs | `"alpine/kubectl"` |
-| `hooks.image.tag` | Image tag for batch jobs | `"1.34.2"` |
+| `hooks.image.tag` | Image tag for batch jobs | `"1.38.0"` |
 | `image.pullPolicy` | Image pull policy | `IfNotPresent` |
 | `image.repository` | Image repository | `ghcr.io/infonl/zookeeper-operator` |
-| `image.tag` | Image tag | `0.2.16-rc.5` |
+| `image.tag` | Image tag | `0.2.16-rc.6` |
 | `labels` | Operator pod labels | `{}` |
 | `nodeSelector` | Map of key-value pairs to be present as labels in the node in which the pod should run | `{}` |
 | `rbac.create` | Create RBAC resources | `true` |
