@@ -14,7 +14,7 @@ image:
   # credentials to publish there anyway. See docker/Dockerfile and this
   # branch's PR description for what CVE remediation this image carries.
   repository: ghcr.io/infonl/zookeeper-operator
-  tag: 0.2.16-rc.5
+  tag: 0.2.17-rc.1
   pullPolicy: IfNotPresent
 
 # Pod-level securityContext for the operator Deployment. Non-empty by
@@ -93,7 +93,7 @@ hooks:
     # /bin/sh). NOT registry.k8s.io/kubectl - that image is distroless with no
     # shell, which breaks the shell-based cleanup hooks.
     repository: alpine/kubectl
-    tag: "1.34.2"
+    tag: "1.38.0"
   ## Whether to create pre-delete hook which ensures that
   ## the operator cannot be deleted till the zookeeper cluster
   ## custom resources have been cleaned up
